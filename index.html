@@ -308,6 +308,20 @@
         display: block;
       }
 
+      /* Static banner artwork fills the cover area like videos do. */
+      .cover img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* Screenshot cover keeps its own aspect ratio so nothing gets cropped. */
+      .cover.cover-shot {
+        height: auto;
+        aspect-ratio: 1057 / 539;
+      }
+
       .card:nth-child(2) .cover,
       .card:nth-child(3) .cover {
         background:
@@ -799,22 +813,31 @@ I enjoy solving practical problems by combining development and animation — fr
               </div>
             </div>
           </article>
-          <article class="card card-disabled">
-            <div class="cover"></div>
+          <article class="card">
+            <div class="cover cover-shot">
+              <img src="takespot-cover.png" alt="TakeSpot pay to rank leaderboard" loading="lazy" />
+            </div>
             <div class="card-body">
-              <h3>Studio CLI</h3>
-              <p>Developer CLI that scaffolds and validates app modules.</p>
+              <h3>TakeSpot</h3>
+              <p>
+                A public pay-to-rank leaderboard where every listing sits where its bid puts it. Highest payment holds
+                #1, no ads and no ranking algorithm involved.
+              </p>
               <div class="tags">
-                <span class="tag">Go</span>
-                <span class="tag">CI/CD</span>
-                <span class="tag">Docker</span>
+                <span class="tag">Payments</span>
+                <span class="tag">Leaderboard</span>
+                <span class="tag">Full-Stack</span>
               </div>
               <div class="card-actions">
-                <span class="btn btn-disabled" aria-label="Studio CLI in production">In Production</span>
+                <a
+                  class="btn"
+                  href="https://takespot.lol/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View TakeSpot project"
+                  >View Project</a
+                >
               </div>
-            </div>
-            <div class="status-overlay" aria-hidden="true">
-              <span>In Production</span>
             </div>
           </article>
         </div>
