@@ -1,3 +1,7 @@
-import { basePath } from "./site.mjs";
+import { basePath, onVercel } from "./site.mjs";
 
-export default { output: "export", basePath, trailingSlash: true };
+export default {
+  ...(!onVercel && { output: "export" }),
+  basePath,
+  trailingSlash: true,
+};
