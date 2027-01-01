@@ -1,0 +1,46 @@
+[
+  {
+    "name": "MINIME",
+    "description": "An AI-powered summariser that condenses long articles, documents, and web content into clear, concise summaries for students, professionals, and researchers.",
+    "media": "project1.mp4",
+    "tags": [
+      "AI",
+      "NLP",
+      "Productivity"
+    ],
+    "url": "https://www.linkedin.com/posts/rishi-yk_built-an-ai-summarizer-minimi-powered-by-activity-7279477922028023809-tHgk?utm_source=share&utm_medium=member_desktop&rcm=ACoAADzPIloBP4PECHSunIjUZgsXye-nWcdevgU"
+  },
+  {
+    "name": "TakeSpot",
+    "description": "A public pay-to-rank leaderboard where every listing sits where its bid puts it. Highest payment holds #1, no ads and no ranking algorithm involved.",
+    "media": "takespot-cover.png",
+    "tags": [
+      "Payments",
+      "Leaderboard",
+      "Full-Stack"
+    ],
+    "url": "https://takespot.lol/"
+  },
+  {
+    "name": "DevVault",
+    "description": "DevVault is a Python CLI tool that helps developers save, search, and retrieve personal code snippets by keyword, language, or tag using local JSON storage and a colorful ANSI terminal UI.",
+    "media": "project3.mp4",
+    "tags": [
+      "Python",
+      "argparse",
+      "JSON"
+    ],
+    "url": "https://rishiyk.github.io/devvault/"
+  },
+  {
+    "name": "Motion Graphics Work",
+    "description": "A curated motion graphics showcase featuring product animations, transitions, and visual storytelling crafted for social and digital campaigns.",
+    "media": "Portfolio.MP4",
+    "tags": [
+      "Motion Design",
+      "After Effects",
+      "Video Editing"
+    ],
+    "url": "https://www.dropbox.com/scl/fo/kmzxe53lyeslf2itdan6q/APgAyf4IIWi-rB3The8-K4M?rlkey=gkxkpma29y25dczdoee0os8sz&st=qmcgzk67&dl=0"
+  }
+]
